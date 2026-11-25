@@ -7,3 +7,7 @@ for (student of studentNames) {
 for (let i = 0; i<5; i++) {
     console.log(i);
 }
+
+for (let i = studentNames.length - 1; i >= 0; i--) {
+    console.log(studentNames[i])
+}
