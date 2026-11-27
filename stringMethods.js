@@ -16,3 +16,9 @@ let programmingLanguage = "JavaScript"
 console.log(programmingLanguage.indexOf("a"))
 console.log(programmingLanguage.lastIndexOf("a"))
 console.log(programmingLanguage.indexOf("z"))
+
+let countryName = "Pakistan"
+
+console.log(countryName.slice(0,3))
+console.log(countryName.slice(5))
+console.log(countryName.slice(-3))
