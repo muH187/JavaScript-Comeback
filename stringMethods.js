@@ -46,3 +46,10 @@ let lastName = "Ali"
 
 console.log(firstName.concat(" ", lastName))
 console.log(`${firstName} ${lastName}`)
+
+let website = "https://example.com"
+
+console.log(website.startsWith("https"))
+console.log(website.endsWith(".com"))
+
+console.log(website.startsWith("example"))
