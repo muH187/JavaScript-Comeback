@@ -31,3 +31,12 @@ let text2 = "apple apple apple"
 
 console.log(text2.replace("apple", "mango"))
 console.log(text2.replaceAll("apple", "banana"))
+
+let fruits = "apple,mango,banana"
+
+let result = fruits.split(",")
+console.log(result)
+
+let myName = "Muhammad Ali"
+let result2 = myName.split(" ")
+console.log(result2)
