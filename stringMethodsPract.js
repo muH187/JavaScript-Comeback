@@ -7,3 +7,9 @@ let email = "ali.developer@gmail.com";
 
 let result2 = email.slice(-9)
 console.log(result2)
+
+let email2 = "ahmed.developer@gmail.com";
+
+let indexAt = email2.indexOf("@")
+let result3 = email2.slice(0, indexAt)
+console.log(result3)
