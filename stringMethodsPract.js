@@ -59,3 +59,14 @@ console.log(website2.lastIndexOf("."))
 
 let atIndex2 = website2.lastIndexOf(".")
 console.log(website2.slice(atIndex2 + 1, website2.length))
+
+// check whether strings are case sensitive
+
+let userInput = "JavaScript";
+let correctWord = "javascript";
+
+if (userInput.toLowerCase() === correctWord.toLowerCase()) {
+    console.log("Both strings are equal")
+} else {
+    console.log("Strings are not equal")
+}
