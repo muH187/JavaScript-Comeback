@@ -40,3 +40,9 @@ console.log(result)
 let myName = "Muhammad Ali"
 let result2 = myName.split(" ")
 console.log(result2)
+
+let firstName = "Muhammad"
+let lastName = "Ali"
+
+console.log(firstName.concat(" ", lastName))
+console.log(`${firstName} ${lastName}`)
