@@ -19,3 +19,10 @@ console.log(result3)
 let message = "   JavaScript is an amazing language   ";
 
 console.log(message.trim())
+
+// count words
+
+let sentence = "JavaScript is very powerful and interesting";
+
+let result4 = sentence.split(" ")
+console.log(result4.length)
