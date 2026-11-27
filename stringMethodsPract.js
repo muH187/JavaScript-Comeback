@@ -13,3 +13,9 @@ let email2 = "ahmed.developer@gmail.com";
 let indexAt = email2.indexOf("@")
 let result3 = email2.slice(0, indexAt)
 console.log(result3)
+
+// remove extra spaces
+
+let message = "   JavaScript is an amazing language   ";
+
+console.log(message.trim())
