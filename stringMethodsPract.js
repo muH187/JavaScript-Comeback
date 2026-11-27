@@ -32,3 +32,13 @@ console.log(result4.length)
 let sentence2 = "I love Python because Python is easy";
 
 console.log(sentence2.replaceAll("Python", "JavaScript"))
+
+// includes
+
+let message2 = "I am learning JavaScript string methods";
+
+if(message2.includes("JavaScript")) {
+    console.log("Word Found")
+} else {
+    console.log("Word not Found")
+}
