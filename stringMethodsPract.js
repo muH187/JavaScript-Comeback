@@ -70,3 +70,13 @@ if (userInput.toLowerCase() === correctWord.toLowerCase()) {
 } else {
     console.log("Strings are not equal")
 }
+
+// whether the website starts with "https://" and ends with ".com"
+
+let website3 = "https://www.google.com";
+
+if(website3.startsWith("https://") && website3.endsWith(".com")) {
+    console.log("True")
+} else {
+    console.log("False")
+}
