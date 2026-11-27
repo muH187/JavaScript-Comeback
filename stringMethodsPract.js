@@ -50,3 +50,12 @@ let fileName = "project_report.pdf";
 let atIndex = fileName.indexOf(".")
 
 console.log(fileName.slice(atIndex, fileName.length))
+
+// last occurence of dot
+
+let website2 = "www.example.com";
+
+console.log(website2.lastIndexOf("."))
+
+let atIndex2 = website2.lastIndexOf(".")
+console.log(website2.slice(atIndex2 + 1, website2.length))
