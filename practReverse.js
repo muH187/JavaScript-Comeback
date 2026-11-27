@@ -9,3 +9,14 @@ for (city of cities) {
 for (let i = cities.length - 1; i>=0; i--) {
     console.log(cities[i])
 }
+
+console.log("Countries Names...")
+const countries = ["Pakistan", "India", "USA", "China", "Russia"]
+
+for (country of countries) {
+    console.log(country)
+}
+
+for (let i = countries.length - 1; i>=0; i--) {
+    console.log(countries[i])
+}
