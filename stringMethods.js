@@ -5,3 +5,8 @@ console.log(userEmail)
 console.log(userEmail.trim())
 console.log(userEmail.trimStart())
 console.log(userEmail.trimEnd())
+
+let message = "I love Pakistan"
+
+console.log(message.includes("love"))
+console.log(message.includes("Hate"))
