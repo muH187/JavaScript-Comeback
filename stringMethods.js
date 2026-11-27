@@ -59,3 +59,8 @@ let str = "JavaScript"
 console.log(str.charAt(0))
 console.log(str.charAt(4))
 console.log(str.at(-2))
+
+// padStart
+
+const hour = "9";
+console.log(hour.padStart(5, "0"))

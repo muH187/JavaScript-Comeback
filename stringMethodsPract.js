@@ -80,3 +80,9 @@ if(website3.startsWith("https://") && website3.endsWith(".com")) {
 } else {
     console.log("False")
 }
+
+// mask
+
+let phoneNumber = "03001234567";
+
+console.log(phoneNumber.replace(slice(0, 6), "*"))
