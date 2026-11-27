@@ -6,4 +6,6 @@ for (city of cities) {
 
 // Let's print reverse cities
 
-for (let i = 0; i)
+for (let i = cities.length - 1; i>=0; i--) {
+    console.log(cities[i])
+}
