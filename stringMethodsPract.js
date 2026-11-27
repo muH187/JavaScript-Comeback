@@ -42,3 +42,11 @@ if(message2.includes("JavaScript")) {
 } else {
     console.log("Word not Found")
 }
+
+// extract .pdf
+
+let fileName = "project_report.pdf";
+
+let atIndex = fileName.indexOf(".")
+
+console.log(fileName.slice(atIndex, fileName.length))
