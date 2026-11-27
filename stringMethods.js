@@ -53,3 +53,9 @@ console.log(website.startsWith("https"))
 console.log(website.endsWith(".com"))
 
 console.log(website.startsWith("example"))
+
+let str = "JavaScript"
+
+console.log(str.charAt(0))
+console.log(str.charAt(4))
+console.log(str.at(-2))
