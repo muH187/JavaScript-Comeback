@@ -22,3 +22,12 @@ let countryName = "Pakistan"
 console.log(countryName.slice(0,3))
 console.log(countryName.slice(5))
 console.log(countryName.slice(-3))
+
+let text = "I love JavaScript, Python, and C languages"
+
+console.log(text.replace("JavaScript", "C++"))
+
+let text2 = "apple apple apple"
+
+console.log(text2.replace("apple", "mango"))
+console.log(text2.replaceAll("apple", "banana"))
