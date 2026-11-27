@@ -26,3 +26,9 @@ let sentence = "JavaScript is very powerful and interesting";
 
 let result4 = sentence.split(" ")
 console.log(result4.length)
+
+// replace words
+
+let sentence2 = "I love Python because Python is easy";
+
+console.log(sentence2.replaceAll("Python", "JavaScript"))
