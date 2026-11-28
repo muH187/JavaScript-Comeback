@@ -92,3 +92,19 @@ console.log(phoneNumber.slice(-4).padStart(phoneNumber.length, "*"))
 const accountNumber = "2502730625210"
 
 console.log(accountNumber.slice(-4).padStart(accountNumber.length, "*"))
+
+// mask the email
+
+let email3 = "muhammadali@gmail.com";
+
+let indexAt2 = email3.indexOf("@")
+
+let username = email3.slice(0, indexAt2)
+
+let maskedUsername = username.slice(0, 2).padEnd(username.length, "*")
+
+let domain = email3.slice(indexAt2)
+
+let result5 = maskedUsername + domain
+
+console.log(result5)
