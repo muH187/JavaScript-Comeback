@@ -108,3 +108,14 @@ let domain = email3.slice(indexAt2)
 let result5 = maskedUsername + domain
 
 console.log(result5)
+
+// mask the another email
+
+const myEmail = "ali.corp.pk@gmail.com"
+
+let indexOfAt = myEmail.indexOf("@")
+let myUsername = myEmail.slice(0, indexOfAt)
+let maskedEmail = myUsername.slice(0, 2).padEnd(myUsername.length, "*")
+let domainOfEmail = myEmail.slice(indexOfAt)
+let finalEmail = maskedEmail + domainOfEmail
+console.log(finalEmail)
