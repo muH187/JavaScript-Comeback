@@ -119,3 +119,12 @@ let maskedEmail = myUsername.slice(0, 2).padEnd(myUsername.length, "*")
 let domainOfEmail = myEmail.slice(indexOfAt)
 let finalEmail = maskedEmail + domainOfEmail
 console.log(finalEmail)
+
+// extract the year
+
+let productCode = "PROD-2026-XYZ";
+
+let productCodeArray = productCode.split("-")
+let theYear = productCodeArray.slice(1, 2)
+
+console.log(theYear)
