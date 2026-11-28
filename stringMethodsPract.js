@@ -86,3 +86,9 @@ if(website3.startsWith("https://") && website3.endsWith(".com")) {
 let phoneNumber = "03001234567";
 
 console.log(phoneNumber.slice(-4).padStart(phoneNumber.length, "*"))
+
+// mask the account number
+
+const accountNumber = "2502730625210"
+
+console.log(accountNumber.slice(-4).padStart(accountNumber.length, "*"))
