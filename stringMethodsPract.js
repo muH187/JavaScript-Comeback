@@ -128,3 +128,9 @@ let productCodeArray = productCode.split("-")
 let theYear = productCodeArray.slice(1, 2)
 
 console.log(theYear)
+
+// extract the year in string
+
+let productCode2 = "PROD-2026-XYZ";
+
+let index
