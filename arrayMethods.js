@@ -103,3 +103,10 @@ console.log(fruitNames.includes("orange"))
     console.log(double)
 }
 
+// filter()
+
+{
+    let marks = [82, 90, 68, 29, 39, 20, 100, 94]
+    let result = marks.filter((num) => num > 30)
+    console.log(result)
+}
