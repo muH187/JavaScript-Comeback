@@ -74,3 +74,19 @@ let fruitNames = ["apple", "banana", "mango", "kivi"]
 console.log(fruitNames.indexOf("kivi"))
 console.log(fruitNames.includes("mango"))
 console.log(fruitNames.includes("orange"))
+
+// forEach()
+
+{ 
+    let numbers = [10, 20, 30, 40, 50]
+
+    numbers.forEach((num, index) => {
+        console.log(index, num)
+    })
+
+    let countryNames = ["Pakistan", "China", "Turkey", "Malaysia"]
+    countryNames.forEach((country, index) => {
+        console.log(index, country)
+    })
+}
+
