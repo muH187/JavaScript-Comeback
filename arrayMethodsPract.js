@@ -67,3 +67,18 @@ console.log(result)
     let result = products.find(product => product.id === 103)
     console.log(result)
 }
+
+// some()
+
+{
+    let products = [
+    { name: "Laptop", stock: 5 },
+    { name: "Mouse", stock: 0 },
+    { name: "Keyboard", stock: 8 },
+    { name: "Monitor", stock: 0 },
+    { name: "USB Cable", stock: 12 }
+];
+
+    let result = products.some(product => product.stock === 0)
+    console.log(result)
+}
