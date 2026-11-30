@@ -90,3 +90,13 @@ console.log(fruitNames.includes("orange"))
     })
 }
 
+// map()
+
+{
+    let numbers = [2, 3, 4, 5, 6, 7, 8]
+    let result = numbers.map((square) => {
+        return square*square
+    })
+    console.log(result)
+}
+
