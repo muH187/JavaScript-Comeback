@@ -145,3 +145,23 @@ console.log(result)
     let updatedProduct = products.filter(product => product.id !== 103)
     console.log(updatedProduct)
 }
+
+// filter and total price
+
+{
+    let products = [
+    { name: "Laptop", price: 80000, stock: 5 },
+    { name: "Mouse", price: 1500, stock: 0 },
+    { name: "Keyboard", price: 3000, stock: 8 },
+    { name: "Monitor", price: 25000, stock: 2 },
+    { name: "USB Cable", price: 500, stock: 0 }
+];
+
+    let result = products.filter(product => product.stock > 0)
+
+    let totalPrice = result.reduce((acc, product) => {
+        return acc + product.price
+    }, 0)
+
+    console.log(totalPrice)
+}
