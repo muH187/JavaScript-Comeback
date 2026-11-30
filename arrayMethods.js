@@ -26,7 +26,7 @@ citiesOfPakistan.shift()
 
 console.log(citiesOfPakistan)
 
-// splice
+// splice - remove elements
 
 let oddNumbers = [1, 3, 7, 9, 11, 13]
 oddNumbers.splice(0, 3)
@@ -35,3 +35,15 @@ console.log(oddNumbers)
 let studentNames = ["Ali", "Zohaib", "Yasir", "Bilal", "Mirza", "Wali"]
 studentNames.splice(1, 2)
 console.log(studentNames)
+
+// splice - insert elements
+
+{
+    let numbers = [10, 30, 40]
+    numbers.splice(1, 0, 20)
+    console.log(numbers)
+
+    let cityNames = ["Lahore", "Islamabad", "Multan"]
+    cityNames.splice(0, 0, "Karachi", "Hyderabad")
+    console.log(cityNames)
+}
