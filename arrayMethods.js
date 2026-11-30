@@ -109,4 +109,14 @@ console.log(fruitNames.includes("orange"))
     let marks = [82, 90, 68, 29, 39, 20, 100, 94]
     let result = marks.filter((num) => num > 30)
     console.log(result)
+
+    let users = [
+        {name: "Ali", age: 22},
+        {name: "Yasir", age: 20},
+        {name: "Umer", age: 17}
+    ]
+
+    let adults = users.filter(user => user.age >= 18)
+    console.log(adults)
 }
+
