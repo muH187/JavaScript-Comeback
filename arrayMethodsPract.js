@@ -130,3 +130,18 @@ console.log(result)
 
     console.log(result)
 }
+
+// remove
+
+{
+    let products = [
+    { id: 101, name: "Laptop", price: 80000 },
+    { id: 102, name: "Mouse", price: 1500 },
+    { id: 103, name: "Keyboard", price: 3000 },
+    { id: 104, name: "Monitor", price: 25000 },
+    { id: 105, name: "USB Cable", price: 500 }
+];
+
+    let updatedProduct = products.filter(product => product.id !== 103)
+    console.log(updatedProduct)
+}
