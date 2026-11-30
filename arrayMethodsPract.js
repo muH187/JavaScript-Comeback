@@ -13,3 +13,19 @@ let result = cart.reduce((acc, product) => {
 }, 0)
 
 console.log(result)
+
+// filter out Out-Of-Stock
+
+{
+    let products = [
+    { name: "Laptop", price: 80000, stock: 5 },
+    { name: "Mouse", price: 1500, stock: 0 },
+    { name: "Keyboard", price: 3000, stock: 8 },
+    { name: "Monitor", price: 25000, stock: 0 },
+    { name: "USB Cable", price: 500, stock: 12 }
+];
+
+    let stock = products.filter((product) => product.stock > 0)
+
+    console.log(stock)
+}
