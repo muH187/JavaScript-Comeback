@@ -47,3 +47,15 @@ console.log(studentNames)
     cityNames.splice(0, 0, "Karachi", "Hyderabad")
     console.log(cityNames)
 }
+
+// splice - replace elements
+
+{
+    let numbers = [10, 20, 30, 40]
+    numbers.splice(0, 1, 5)
+    console.log(numbers)
+
+    let cityNames = ["Lahore", "Islamabad", "Multan"]
+    cityNames.splice(2, 1, "Karachi")
+    console.log(cityNames)
+}
