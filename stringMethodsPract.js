@@ -133,4 +133,7 @@ console.log(theYear)
 
 let productCode2 = "PROD-2026-XYZ";
 
-let index
+let firstHyphen = productCode2.indexOf("-")
+let lastHyphen = productCode2.lastIndexOf("-")
+
+console.log(productCode2.slice(firstHyphen + 1, lastHyphen))
