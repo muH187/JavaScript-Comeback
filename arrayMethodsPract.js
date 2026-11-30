@@ -98,3 +98,19 @@ console.log(result)
 
     console.log(result)
 }
+
+// find index 
+
+{
+    let products = [
+    { id: 101, name: "Laptop", price: 80000 },
+    { id: 102, name: "Mouse", price: 1500 },
+    { id: 103, name: "Keyboard", price: 3000 },
+    { id: 104, name: "Monitor", price: 25000 },
+    { id: 105, name: "USB Cable", price: 500 }
+];
+    
+    let result = products.findIndex(product => product.id === 104)
+
+    console.log(result)
+}
