@@ -114,3 +114,19 @@ console.log(result)
 
     console.log(result)
 }
+
+// sort in ascending order
+
+{
+    let products = [
+    { name: "Laptop", price: 80000 },
+    { name: "Mouse", price: 1500 },
+    { name: "Keyboard", price: 3000 },
+    { name: "Monitor", price: 25000 },
+    { name: "USB Cable", price: 500 }
+];
+
+    let result = products.sort((productA, productB) => productA.price - productB.price)
+
+    console.log(result)
+}
