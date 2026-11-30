@@ -216,3 +216,21 @@ console.log(result)
     let productNames = products.map(product => product.name)
     console.log(productNames)
 }
+
+// name of the products are in stock
+
+{
+    let products = [
+    { name: "Laptop", price: 80000, stock: 5 },
+    { name: "Mouse", price: 1500, stock: 0 },
+    { name: "Keyboard", price: 3000, stock: 8 },
+    { name: "Monitor", price: 25000, stock: 0 },
+    { name: "USB Cable", price: 500, stock: 12 }
+];
+
+    let availableProducts = products.filter(product => product.stock > 0)
+
+    let productNames = availableProducts.map(product => product.name)
+
+    console.log(productNames)
+}
