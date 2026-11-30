@@ -161,3 +161,15 @@ console.log(fruitNames.includes("orange"))
     let result = fruits.sort()
     console.log(result)
 }
+
+// reverse()
+
+{
+    let numbers = [2, 4, 6, 8]
+    numbers.reverse()
+    console.log(numbers)
+
+    let cityNames = ["Lahore", "Islamabad", "Karachi"]
+    cityNames.reverse()
+    console.log(cityNames)
+}
