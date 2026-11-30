@@ -183,3 +183,21 @@ console.log(result)
 
     console.log(expensiveProduct)
 }
+
+// total inventory
+
+{
+    let products = [
+    { name: "Laptop", price: 80000, stock: 5 },
+    { name: "Mouse", price: 1500, stock: 10 },
+    { name: "Keyboard", price: 3000, stock: 8 },
+    { name: "Monitor", price: 25000, stock: 2 },
+    { name: "USB Cable", price: 500, stock: 20 }
+];
+
+    let totalInventory = products.reduce((acc, product) => {
+        return acc + (product.price * product.stock)
+    }, 0)
+
+    console.log(totalInventory)
+}
