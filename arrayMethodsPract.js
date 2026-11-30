@@ -82,3 +82,19 @@ console.log(result)
     let result = products.some(product => product.stock === 0)
     console.log(result)
 }
+
+// every()
+
+{
+    let products = [
+    { name: "Laptop", stock: 5 },
+    { name: "Mouse", stock: 3 },
+    { name: "Keyboard", stock: 8 },
+    { name: "Monitor", stock: 2 },
+    { name: "USB Cable", stock: 12 }
+];
+
+    let result = products.every(product => product.stock > 0)
+
+    console.log(result)
+}
