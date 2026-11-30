@@ -120,3 +120,14 @@ console.log(fruitNames.includes("orange"))
     console.log(adults)
 }
 
+// find() & findIndex()
+
+{
+    let numbers = [10, 20, 30, 40]
+    let result = numbers.find(num => num > 20)
+    console.log(result)
+
+    let result2 = numbers.findIndex(num => num > 30)
+    console.log(result2)
+}
+
