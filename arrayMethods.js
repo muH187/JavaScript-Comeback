@@ -59,3 +59,11 @@ console.log(studentNames)
     cityNames.splice(2, 1, "Karachi")
     console.log(cityNames)
 }
+
+// slice - doesn't modify the original array
+
+{
+    let numbers = [10, 20, 30, 40, 50, 60]
+    let result = numbers.slice(1, 4)
+    console.log(result)
+}
