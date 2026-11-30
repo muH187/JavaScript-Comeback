@@ -131,3 +131,13 @@ console.log(fruitNames.includes("orange"))
     console.log(result2)
 }
 
+// reduce()
+
+{ 
+    let numbers = [10, 20, 30, 40, 50, 60]
+    let result = numbers.reduce((accumulator, currentValue) => {
+        return accumulator + currentValue
+    })
+
+    console.log(result)
+}
