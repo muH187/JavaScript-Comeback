@@ -29,3 +29,26 @@ console.log(result)
 
     console.log(stock)
 }
+
+// apply 10% discount
+
+{
+    let products = [
+    { name: "Laptop", price: 80000 },
+    { name: "Mouse", price: 1500 },
+    { name: "Keyboard", price: 3000 },
+    { name: "Monitor", price: 25000 }
+];
+
+    let applyDiscount = products.map((product) => {
+        return {
+            name: product.name,
+            price: product.price,
+            discountedPrice: product.price * 0.9
+        }
+            
+            
+    })
+    
+    console.log(applyDiscount)
+}
