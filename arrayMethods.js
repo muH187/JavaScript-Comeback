@@ -25,3 +25,13 @@ let citiesOfPakistan = ["New York City", "Karachi", "Lahore"]
 citiesOfPakistan.shift()
 
 console.log(citiesOfPakistan)
+
+// splice
+
+let oddNumbers = [1, 3, 7, 9, 11, 13]
+oddNumbers.splice(0, 3)
+console.log(oddNumbers)
+
+let studentNames = ["Ali", "Zohaib", "Yasir", "Bilal", "Mirza", "Wali"]
+studentNames.splice(1, 2)
+console.log(studentNames)
