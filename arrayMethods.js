@@ -98,5 +98,8 @@ console.log(fruitNames.includes("orange"))
         return square*square
     })
     console.log(result)
+
+    let double = numbers.map((num) => num * 2)
+    console.log(double)
 }
 
