@@ -153,3 +153,11 @@ console.log(fruitNames.includes("orange"))
     let result2 = numbers2.every(num => num > 30) //false
     console.log(result2)
 }
+
+// sort()
+
+{
+    let fruits = ["mango", "apple", "kivi", "banana", "grapes"]
+    let result = fruits.sort()
+    console.log(result)
+}
