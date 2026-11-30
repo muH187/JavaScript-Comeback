@@ -67,3 +67,10 @@ console.log(studentNames)
     let result = numbers.slice(1, 4)
     console.log(result)
 }
+
+// indexOf() & include()
+
+let fruitNames = ["apple", "banana", "mango", "kivi"]
+console.log(fruitNames.indexOf("kivi"))
+console.log(fruitNames.includes("mango"))
+console.log(fruitNames.includes("orange"))
