@@ -141,3 +141,15 @@ console.log(fruitNames.includes("orange"))
 
     console.log(result)
 }
+
+// some and every
+
+{
+    let numbers = [10, 20, 30, 40, 50, 60]
+    let result = numbers.some(num => num > 40)
+    console.log(result) //True
+
+    let numbers2 = [10, 20, 30, 40, 50, 60]
+    let result2 = numbers2.every(num => num > 30) //false
+    console.log(result2)
+}
