@@ -52,3 +52,18 @@ console.log(result)
     
     console.log(applyDiscount)
 }
+
+// find 
+
+{
+    let products = [
+    { id: 101, name: "Laptop", price: 80000 },
+    { id: 102, name: "Mouse", price: 1500 },
+    { id: 103, name: "Keyboard", price: 3000 },
+    { id: 104, name: "Monitor", price: 25000 },
+    { id: 105, name: "USB Cable", price: 500 }
+];
+
+    let result = products.find(product => product.id === 103)
+    console.log(result)
+}
