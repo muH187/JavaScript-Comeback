@@ -340,3 +340,21 @@ console.log(result)
 
     console.log(totalSalaryPaid) 
 }
+
+// total revenue generated from completed orders
+
+{
+    let orders = [
+    { orderId: 1, customer: "Ali", amount: 5000, status: "completed" },
+    { orderId: 2, customer: "Ahmed", amount: 3000, status: "pending" },
+    { orderId: 3, customer: "Daniyal", amount: 7000, status: "completed" },
+    { orderId: 4, customer: "Salman", amount: 2000, status: "cancelled" },
+    { orderId: 5, customer: "Adeel", amount: 4000, status: "completed" }
+];
+
+    let completedOrders = orders.filter(product => product.status === "completed")
+    let totalRevenue = completedOrders.reduce((revenue, currentRevenue) => {
+        return revenue + currentRevenue.amount
+    }, 0)
+    console.log(totalRevenue)
+}
