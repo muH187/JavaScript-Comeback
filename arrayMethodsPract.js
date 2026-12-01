@@ -270,3 +270,19 @@ console.log(result)
 
     console.log(productsMoreThan5K)
 }
+
+// product names less than 10k
+
+{
+    let products = [
+    { name: "Laptop", price: 80000 },
+    { name: "Mouse", price: 1500 },
+    { name: "Keyboard", price: 3000 },
+    { name: "Monitor", price: 25000 },
+    { name: "USB Cable", price: 500 }
+];
+
+    let productsLessThan10K = products.filter(product => product.price < 10000)
+    let productNames = productsLessThan10K.map(product => product.name)
+    console.log(productNames)
+}
