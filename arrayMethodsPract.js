@@ -234,3 +234,23 @@ console.log(result)
 
     console.log(productNames)
 }
+
+// find average
+
+{
+    let products = [
+    { name: "Laptop", price: 80000 },
+    { name: "Mouse", price: 1500 },
+    { name: "Keyboard", price: 3000 },
+    { name: "Monitor", price: 25000 },
+    { name: "USB Cable", price: 500 }
+];
+
+    let totalPrice = products.reduce((acc, currentValue) => {
+        return acc + currentValue.price
+    }, 0)
+
+    let averagePrice = totalPrice / products.length
+
+    console.log(averagePrice)
+}
