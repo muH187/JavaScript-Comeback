@@ -286,3 +286,22 @@ console.log(result)
     let productNames = productsLessThan10K.map(product => product.name)
     console.log(productNames)
 }
+
+// total price of inventory
+
+{
+    let products = [
+    { name: "Laptop", price: 80000, stock: 5 },
+    { name: "Mouse", price: 1500, stock: 0 },
+    { name: "Keyboard", price: 3000, stock: 10 },
+    { name: "Monitor", price: 25000, stock: 0 },
+    { name: "USB Cable", price: 500, stock: 20 }
+];
+
+    let availableProducts = products.filter(product => product.stock > 0)
+    let totalPrice = availableProducts.reduce((accumulative, product) => {
+        return accumulative + (product.price * product.stock)
+    }, 0)
+
+    console.log(totalPrice)
+}
