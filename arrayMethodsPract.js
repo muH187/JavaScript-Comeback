@@ -321,3 +321,22 @@ console.log(result)
     let productNames = productCriteria.map(product => product.name)
     console.log(productNames)
 }
+
+// filter salary based on designation
+
+{
+    let employees = [
+    { name: "Ali", department: "IT", salary: 80000 },
+    { name: "Ahmed", department: "HR", salary: 50000 },
+    { name: "Daniyal", department: "IT", salary: 90000 },
+    { name: "Salman", department: "Finance", salary: 60000 },
+    { name: "Adeel", department: "IT", salary: 70000 }
+];
+
+    let employeesOfIT = employees.filter(employee => employee.department === "IT")
+    let totalSalaryPaid = employeesOfIT.reduce((accumulative, employee) => {
+        return accumulative + employee.salary
+    }, 0)
+
+    console.log(totalSalaryPaid) 
+}
