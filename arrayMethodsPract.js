@@ -305,3 +305,19 @@ console.log(result)
 
     console.log(totalPrice)
 }
+
+// more than 5 stock and less than 5000 price
+
+{
+    let products = [
+    { id: 101, name: "Laptop", price: 80000, stock: 5 },
+    { id: 102, name: "Mouse", price: 1500, stock: 10 },
+    { id: 103, name: "Keyboard", price: 3000, stock: 8 },
+    { id: 104, name: "Monitor", price: 25000, stock: 3 },
+    { id: 105, name: "USB Cable", price: 500, stock: 20 }
+];
+
+    let productCriteria = products.filter(product => product.stock > 5 && product.price < 5000)
+    let productNames = productCriteria.map(product => product.name)
+    console.log(productNames)
+}
