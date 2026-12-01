@@ -121,3 +121,35 @@
     }
     
 }
+
+// discount calculation
+
+{
+    let purchaseAmount = 12000;
+    let membership = "gold";
+    let discount = 0;
+    let discountAmount = 0
+
+    if (purchaseAmount < 0 || membership !== "gold" || membership !== "silver" || membership !== "regular") {
+        console.log("Invalid purchase amount.")
+    } else if (membership === "gold" && purchaseAmount >= 10000) {
+        discount = 20
+        discountAmount = purchaseAmount * discount / 100
+    } else if (membership === "gold" && purchaseAmount < 10000) {
+        discount = 15
+        discountAmount = purchaseAmount * discount / 100
+    } else if (membership === "silver" && purchaseAmount >= 10000) {
+        discount = 10
+        discountAmount = purchaseAmount * discount / 100
+    } else if (membership === "silver" && purchaseAmount < 10000) {
+        discount = 5
+        discountAmount = purchaseAmount * discount / 100
+    } else {
+        discount = 0
+    }
+
+    if (purchaseAmount >= 0) {
+        console.log(`Your discount is Rs. ${discount}`)
+        console.log(`Your invoice after discount is Rs. ${discountAmount}`)
+    }
+}
