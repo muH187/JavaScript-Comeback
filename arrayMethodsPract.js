@@ -358,3 +358,23 @@ console.log(result)
     }, 0)
     console.log(totalRevenue)
 }
+
+// count employees respective of their departments
+
+{
+    let employees = [
+    { name: "Ali", department: "IT" },
+    { name: "Ahmed", department: "HR" },
+    { name: "Daniyal", department: "IT" },
+    { name: "Salman", department: "Finance" },
+    { name: "Adeel", department: "IT" },
+    { name: "Usman", department: "HR" }
+];
+
+    let departmentCounts = employees.reduce((count, employee) => {
+        count[employee.department] = (count[employee.department] || 0) + 1
+        return count
+    }, {})
+
+    console.log(departmentCounts)
+}
