@@ -113,7 +113,7 @@
     } else if (experience >= 3 && rating === 4) {
         bonus = salary * 8/100
     } else {
-        bonus = salary * 100/100
+        bonus = 0
     }
 
     if (experience >= 0 && rating >= 1 && rating <= 5) {
