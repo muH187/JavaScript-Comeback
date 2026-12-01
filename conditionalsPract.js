@@ -54,3 +54,20 @@
         console.log("Invalid Marks")
     }
 }
+
+// login authentication system
+
+{
+    let username = "admin";
+    let password = "12345";
+
+    if (username === "admin" && password === "12345") {
+        console.log("Login Successful")
+    } else if (username !== "admin" && password === "12345") {
+        console.log("Invalid Username")
+    } else if (password !== "12345" && username === "admin") {
+        console.log("Invalid Password")
+    } else {
+        console.log("Both are incorrect")
+    }
+}
