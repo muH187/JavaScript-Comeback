@@ -93,3 +93,31 @@
         console.log(`Your monthly bill is Rs. ${bill}.`)
     }
 }
+
+// calculate bonus according to experience and rating
+
+{
+    let experience = 4;
+    let rating = 4;
+    let salary = 50000;
+    let bonus = 0;
+
+    if (experience < 0 || rating < 1 || rating > 5) {
+        console.log("Invalid Employee Information.")
+    } else if (experience >= 5 && rating === 5) {
+        bonus = salary * 20/100
+    } else if (experience >= 5 && rating === 4) {
+        bonus = salary * 15/100
+    } else if (experience >= 3 && rating === 5) {
+        bonus = salary * 10/100
+    } else if (experience >= 3 && rating === 4) {
+        bonus = salary * 8/100
+    } else {
+        bonus = salary * 100/100
+    }
+
+    if (experience >= 0 && rating >= 1 && rating <= 5) {
+        console.log(`Your bonus is Rs. ${bonus}.`)  
+    }
+    
+}
