@@ -254,3 +254,19 @@ console.log(result)
 
     console.log(averagePrice)
 }
+
+// products more than 5000
+
+{
+    let products = [
+    { name: "Laptop", price: 80000 },
+    { name: "Mouse", price: 1500 },
+    { name: "Keyboard", price: 3000 },
+    { name: "Monitor", price: 25000 },
+    { name: "USB Cable", price: 500 }
+];
+
+    let productsMoreThan5K = products.filter(product => product.price > 5000)
+
+    console.log(productsMoreThan5K)
+}
