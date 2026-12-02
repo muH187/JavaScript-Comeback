@@ -129,27 +129,34 @@
     let membership = "gold";
     let discount = 0;
     let discountAmount = 0
+    let finalAmount = 0
 
-    if (purchaseAmount < 0 || membership !== "gold" || membership !== "silver" || membership !== "regular") {
+    if (purchaseAmount < 0) {
         console.log("Invalid purchase amount.")
+    } else if (membership !== "gold" && membership !== "silver" && membership !== "regular") {
+        console.log("Invalid membership.")
     } else if (membership === "gold" && purchaseAmount >= 10000) {
         discount = 20
         discountAmount = purchaseAmount * discount / 100
+        finalAmount = purchaseAmount - discountAmount
     } else if (membership === "gold" && purchaseAmount < 10000) {
         discount = 15
         discountAmount = purchaseAmount * discount / 100
+        finalAmount = purchaseAmount - discountAmount
     } else if (membership === "silver" && purchaseAmount >= 10000) {
         discount = 10
         discountAmount = purchaseAmount * discount / 100
+        finalAmount = purchaseAmount - discountAmount
     } else if (membership === "silver" && purchaseAmount < 10000) {
         discount = 5
         discountAmount = purchaseAmount * discount / 100
+        finalAmount = purchaseAmount - discountAmount
     } else {
-        discount = 0
+        finalAmount = purchaseAmount
     }
 
-    if (purchaseAmount >= 0) {
-        console.log(`Your discount is Rs. ${discount}`)
-        console.log(`Your invoice after discount is Rs. ${discountAmount}`)
+    if (purchaseAmount >= 0 && (membership === "gold" || membership === "silver" || membership === "regular")) {
+        console.log(`Your discount amount is Rs. ${discountAmount}`)
+        console.log(`Your invoice after discount is Rs. ${finalAmount}`)
     }
 }
