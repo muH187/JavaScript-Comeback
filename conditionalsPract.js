@@ -200,19 +200,19 @@
     } else {
             if (experience >= 5 && rating === 5) {
             increment = 20
-        } else if (experience >= 5 && rating === 4) {
-            increment = 15
-        } else if (experience >= 3 && experience < 5 && rating === 5) {
-            increment = 15
-        } else if (experience >= 3 && experience < 5 && rating === 4) {
-            increment = 10
-        } else if (experience < 3 && rating === 5) {
-            increment = 10
-        } else if (experience < 3 && rating === 4) {
-            increment = 5
-        } else {
-            increment = 0
-        }
+            } else if (experience >= 5 && rating === 4) {
+                increment = 15
+            } else if (experience >= 3 && experience < 5 && rating === 5) {
+                increment = 15
+            } else if (experience >= 3 && experience < 5 && rating === 4) {
+                increment = 10
+            } else if (experience < 3 && rating === 5) {
+                increment = 10
+            } else if (experience < 3 && rating === 4) {
+                increment = 5
+            } else {
+                increment = 0
+            }
 
         incrementAmount = salary * increment / 100
         salaryAfterIncrement = salary + incrementAmount
