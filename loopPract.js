@@ -98,3 +98,18 @@
         console.log(numbers[i])
     }
 }
+
+// count occurrences 
+
+{
+    let numbers = [5, 10, 5, 20, 5, 30, 10, 5, 40];
+    let target = 5
+    let count = 0
+
+    for (let i = 0; i < numbers.length; i++) {
+        if(target === numbers[i]) {
+            count++
+        }
+    }
+    console.log(`The occurrences of 5 is: ${count}`)
+}
