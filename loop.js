@@ -57,4 +57,14 @@
     for (let character of name) {
         console.log(character)
     }
+
+    let employees = [
+    { name: "Ali", salary: 50000 },
+    { name: "Ahmed", salary: 70000 },
+    { name: "Daniyal", salary: 60000 }
+];
+
+    for (let employee of employees) {
+        console.log(employee.name, employee.salary)
+    }
 }
