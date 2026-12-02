@@ -62,9 +62,28 @@
     { name: "Ali", salary: 50000 },
     { name: "Ahmed", salary: 70000 },
     { name: "Daniyal", salary: 60000 }
-];
+    ];
 
     for (let employee of employees) {
         console.log(employee.name, employee.salary)
+    }
+}
+
+// for in loop
+
+{
+    let user = {
+    name: "Ali",
+    age: 25,
+    address: "Maymar",
+    city: "Karachi"
+    }; 
+    
+    for (let key in user) {
+        console.log(key)
+    }
+
+    for (let key in user) {
+        console.log(key, user[key])
     }
 }
