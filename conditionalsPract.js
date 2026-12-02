@@ -160,3 +160,23 @@
         console.log(`Your invoice after discount is Rs. ${finalAmount}`)
     }
 }
+
+// ATM withdrawal system
+
+{
+    let balance = 50000;
+    let withdrawalAmount = 15000;
+    let remainingBalance = 0;
+
+    if(withdrawalAmount <= 0) {
+        console.log("Invalid withrawal amount.")
+    } else if (withdrawalAmount > balance) {
+        console.log("Insufficient Balance.")
+    } else if (withdrawalAmount % 500 !== 0) {
+        console.log("Please enter an amount in multiples of 500.")
+    } else {
+        remainingBalance = balance - withdrawalAmount
+        console.log("Withdrawal Successful.")
+        console.log(`Your remaining balance is: Rs. ${remainingBalance}.`)
+    }
+}
