@@ -38,3 +38,17 @@
 
     console.log(sum)
 }
+
+// for loops
+
+{
+    let fruits = ["apple", "mango", "banana", "grapes"]
+
+    for (let fruit of fruits) {
+        console.log(fruit)
+    }
+
+    for (let i = fruits.length - 1; i >= 0; i--) {
+        console.log(fruits[i])
+    }
+}
