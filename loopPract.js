@@ -46,7 +46,7 @@
     let countPositive = 0
     let countNegative = 0
 
-    for (let i = 0; i <= numbers.length + 1; i++) {
+    for (let i = 0; i < numbers.length; i++) {
         if(numbers[i] > 0) {
             countPositive++
         } else if(numbers[i] < 0) {
