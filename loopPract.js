@@ -58,3 +58,19 @@
 
     console.log(`Positive: ${countPositive}, Negative: ${countNegative}, Zero: ${countZero}`)
 }
+
+// find largest number
+
+{
+    let numbers = [45, 12, 89, 34, 67, 23, 95, 10, 101];
+    let largestNum = numbers[0]
+
+    for (let i = 1; i < numbers.length; i++) {
+        if(numbers[i] > largestNum) {
+            largestNum = numbers[i]
+        }
+    }
+
+    console.log(largestNum)
+
+}
