@@ -113,3 +113,21 @@
     }
     console.log(`The occurrences of 5 is: ${count}`)
 }
+
+// find second largest number
+
+{
+    let numbers = [45, 12, 89, 34, 67, 23, 95, 10, 72];
+    let largest = numbers[0]
+    let secondLargest = -Infinity
+
+    for (let i = 1; i < numbers.length; i++) {
+        if(numbers[i] > largest) {
+            secondLargest = largest
+            largest = numbers[i]
+        }
+    }
+
+    console.log("Largest: ", largest)
+    console.log("Second Largest: ", secondLargest)
+}
