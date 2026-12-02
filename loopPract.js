@@ -36,3 +36,25 @@
         console.log(`7 x ${i} = ${number*i}`)
     }
 }
+
+// count zero, positive, and negative numbers
+
+{
+    let numbers = [10, -5, 0, 25, -12, 0, 8, -3, 15];
+
+    let countZero = 0
+    let countPositive = 0
+    let countNegative = 0
+
+    for (let i = 0; i <= numbers.length + 1; i++) {
+        if(numbers[i] > 0) {
+            countPositive++
+        } else if(numbers[i] < 0) {
+            countNegative++
+        } else if(numbers[i] === 0) {
+            countZero++
+        }
+    }
+
+    console.log(`Positive: ${countPositive}, Negative: ${countNegative}, Zero: ${countZero}`)
+}
