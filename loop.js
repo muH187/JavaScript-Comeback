@@ -27,4 +27,14 @@
         console.log("I love Pakistan")
         a++
     }
+
+    let p = 1
+    let sum = 0
+
+    while (p <= 5) {
+        sum = sum + p
+        p++
+    }
+
+    console.log(sum)
 }
