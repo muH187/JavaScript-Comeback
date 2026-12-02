@@ -131,3 +131,32 @@
     console.log("Largest: ", largest)
     console.log("Second Largest: ", secondLargest)
 }
+
+// for of loop: find total
+
+{
+    let prices = [1500, 2500, 1000, 3500, 2000];
+    let totalPrice = 0
+
+    for (let price of prices) {
+        totalPrice = totalPrice + price
+    }
+
+    console.log("Total Price is: ", totalPrice)
+}
+
+// count vowels
+
+{
+    let text = "JavaScript is an amazing programming language";
+    const vowels = "aeiou"
+    let count = 0
+
+    for (let character of text) {
+        if(vowels.includes(character)) {
+            count++
+        }
+    }
+
+    console.log("Total Vowels in the sentence are: ", count)
+}
