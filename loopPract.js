@@ -1,0 +1,28 @@
+// print 1 to 10.
+
+{
+    for (let i = 1; i <= 10; i++) {
+        console.log(i)
+    }
+}
+
+// calculate sum from 1 to 100
+
+{
+    let sum = 0;
+
+    for (let i = 1; i <= 100; i++) {
+        sum = sum + i
+    }
+    console.log(sum)
+}
+
+// display only even numbers from 1 to 50
+
+// {
+//     for (let i = 1; i <= 50; i++) {
+//         if(i % 2 === 0) {
+//             console.log(i)
+//         }
+//     }
+// }
