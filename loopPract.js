@@ -72,5 +72,19 @@
     }
 
     console.log(largestNum)
+}
 
+// find smallest number
+
+{
+    let numbers = [45, 12, 89, 34, 67, 23, 95, 10, 5, 72];
+    let smallestNum = numbers[0]
+
+    for (let i = 1; i < numbers.length; i++) {
+        if (numbers[i] < smallestNum) {
+            smallestNum = numbers[i]
+        }
+    }
+
+    console.log(smallestNum)
 }
