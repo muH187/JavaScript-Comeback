@@ -180,3 +180,45 @@
         console.log(`Your remaining balance is: Rs. ${remainingBalance}.`)
     }
 }
+
+// salary increment calculator
+
+{
+    let salary = 60000;
+    let experience = 6;
+    let rating = 5;
+    let increment = 0;
+    let incrementAmount = 0;
+    let salaryAfterIncrement = 0;
+
+    if (salary <= 0) {
+        console.log("Invalid Salary.")
+    } else if (experience < 0) {
+        console.log("Invalid Experience.")
+    } else if (rating < 1 || rating > 5) {
+        console.log("Invalid performance rating.")
+    } else {
+            if (experience >= 5 && rating === 5) {
+            increment = 20
+        } else if (experience >= 5 && rating === 4) {
+            increment = 15
+        } else if (experience >= 3 && experience < 5 && rating === 5) {
+            increment = 15
+        } else if (experience >= 3 && experience < 5 && rating === 4) {
+            increment = 10
+        } else if (experience < 3 && rating === 5) {
+            increment = 10
+        } else if (experience < 3 && rating === 4) {
+            increment = 5
+        } else {
+            increment = 0
+        }
+
+        incrementAmount = salary * increment / 100
+        salaryAfterIncrement = salary + incrementAmount
+
+        console.log(`Your increment amount is: Rs. ${incrementAmount}.`)
+        console.log(`Your salary after increment: Rs. ${salaryAfterIncrement}.`)
+    }    
+    
+}
