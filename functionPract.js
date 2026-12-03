@@ -21,3 +21,26 @@
 
     console.log(checkEvenOdd(7))
 }
+
+// calculate discount on a product
+
+{
+    function calculateDiscount (price) {
+        let discount = 0
+        let discountedAmount = 0
+        if(price >= 10000) {
+            discount = 20
+            discountedAmount = price * discount / 100
+            return price - discountedAmount
+        } else if(price >= 5000 && price < 10000) {
+            discount = 10
+            discountedAmount = price * discount / 100
+            return price - discountedAmount
+        } else {
+            discountedAmount = price
+            return price
+        }
+    }
+
+    console.log(calculateDiscount(12000))
+}
