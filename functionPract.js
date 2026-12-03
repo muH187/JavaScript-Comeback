@@ -58,7 +58,28 @@
         }
         return largestNum
     }
-    
+
     let numbers = [45, 89, 23, 100, 67, 34, 95];
     console.log(findLargest(numbers))
+}
+
+// total marks and percentage
+
+{
+    function calculateResult (marks) {
+        let totalMarks = 0
+        let percentage = 0
+        for(let i = 0; i < marks.length; i++) {
+            totalMarks = totalMarks + marks[i]
+        }
+
+        percentage = totalMarks / marks.length
+
+        return {
+            totalMarks: totalMarks,
+            percentage: percentage
+        }
+    }
+    let marks = [85, 90, 78, 92, 75];
+    console.log(calculateResult(marks))
 }
