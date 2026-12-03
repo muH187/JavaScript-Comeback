@@ -105,3 +105,26 @@
     let studentsMarks = [85, 42, 67, 30, 90, 55, 48, 72];
     console.log(countResults(studentsMarks))
 }
+
+// find name containing most characters
+
+{
+    function findLongestName (studentNames) {
+        let longestName = studentNames[0]
+        for(let i = 1; i < studentNames.length; i++) {
+            if (studentNames[i].length > longestName.length) {
+                longestName = studentNames[i]
+            }
+        }
+        return longestName
+    }
+    let studentNames = [
+    "Ali",
+    "Muhammad",
+    "Ahmed",
+    "Abdul Rahman",
+    "Daniyal",
+    "Alexander"
+    ];
+    console.log(findLongestName(studentNames))
+}
