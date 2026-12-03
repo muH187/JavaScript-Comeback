@@ -83,3 +83,25 @@
     let marks = [85, 90, 78, 92, 75];
     console.log(calculateResult(marks))
 }
+
+// count failed and passed students
+
+{
+    function countResults (studentsMarks) {
+        let countPassedStd = 0
+        let countFailedStd = 0
+        for(let i = 0; i < studentsMarks.length; i++) {
+            if(studentsMarks[i] >= 50) {
+                countPassedStd++
+            } else {
+                countFailedStd++
+            }
+        }
+        return {
+            countPassedStd: countPassedStd,
+            countFailedStd: countFailedStd
+        }
+    }   
+    let studentsMarks = [85, 42, 67, 30, 90, 55, 48, 72];
+    console.log(countResults(studentsMarks))
+}
