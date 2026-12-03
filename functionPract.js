@@ -73,7 +73,7 @@
             totalMarks = totalMarks + marks[i]
         }
 
-        percentage = totalMarks / marks.length
+        percentage = (totalMarks / (marks.length * 100)) * 100
 
         return {
             totalMarks: totalMarks,
