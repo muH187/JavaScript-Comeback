@@ -160,3 +160,22 @@
 
     console.log("Total Vowels in the sentence are: ", count)
 }
+
+// count uppercase & lowercase
+
+{
+    let text = "JavaScript Is VERY Interesting";
+    let upperCase = 0;
+    let lowerCase = 0;
+
+    for(let character of text) {
+        if(character >= "A" && character <= "Z") {
+            upperCase++
+        } else if (character >= "a" && character <= "z") {
+            lowerCase++
+        }
+    }
+
+    console.log("Uppercase: ", upperCase)
+    console.log("LowerCase: ", lowerCase)
+}
