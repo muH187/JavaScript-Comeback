@@ -128,3 +128,26 @@
     ];
     console.log(findLongestName(studentNames))
 }
+
+// find expensive product
+
+{
+    function findMostExpensive (products) {
+        let expensiveProduct = products[0]
+        for(let i = 1; i < products.length; i++) {
+            if(products[i].price > expensiveProduct.price) {
+                expensiveProduct = products[i]
+            }
+        }
+        return expensiveProduct
+    }
+    let products = [
+    { name: "Laptop", price: 120000 },
+    { name: "Mouse", price: 2500 },
+    { name: "Keyboard", price: 4500 },
+    { name: "Monitor", price: 35000 },
+    { name: "Headphones", price: 8000 }
+    ];
+
+    console.log(findMostExpensive(products))
+}
