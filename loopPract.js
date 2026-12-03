@@ -201,3 +201,32 @@
     }
     console.log(sum)
 }
+
+// print even number
+
+{
+    let i = 1
+    while(i <= 50) {
+        if(i % 2 === 0) {
+            console.log(i)
+        }
+        i++
+    }
+}
+
+// simple guessing game
+
+{
+    let secretNumber = 7;
+    let guess = 0;
+
+    while (guess !== secretNumber) {
+        guess = Number(prompt("Guess the secret number:"));
+
+        if (guess !== secretNumber) {
+            console.log("Wrong guess! Try again.");
+        } else {
+            console.log("Congratulations! You guessed it.");
+        }
+    }
+}
