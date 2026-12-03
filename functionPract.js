@@ -44,3 +44,21 @@
 
     console.log(calculateDiscount(12000))
 }
+
+// find largest number
+
+{
+    
+    function findLargest (numbers) {
+        let largestNum = numbers[0]
+        for(let i = 1; i < numbers.length; i++) {
+            if(numbers[i] > largestNum) {
+                largestNum = numbers[i]
+            }
+        }
+        return largestNum
+    }
+    
+    let numbers = [45, 89, 23, 100, 67, 34, 95];
+    console.log(findLargest(numbers))
+}
