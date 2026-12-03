@@ -216,17 +216,28 @@
 
 // simple guessing game
 
-{
-    let secretNumber = 7;
-    let guess = 0;
+// {
+//     let secretNumber = 7;
+//     let guess = 0;
 
-    while (guess !== secretNumber) {
-        guess = Number(prompt("Guess the secret number:"));
+//     while (guess !== secretNumber) {
+//         guess = Number(prompt("Guess the secret number:"));
 
-        if (guess !== secretNumber) {
-            console.log("Wrong guess! Try again.");
-        } else {
-            console.log("Congratulations! You guessed it.");
-        }
-    }
-}
+//         if (guess !== secretNumber) {
+//             console.log("Wrong guess! Try again.");
+//         } else {
+//             console.log("Congratulations! You guessed it.");
+//         }
+//     }
+// }
+
+// reverse with while loop
+
+// {
+//     let number = 12345;
+//     let i = number.length
+//     while(i === 0) {
+//         console.log(number[i])
+//         i--
+//     }
+// }
