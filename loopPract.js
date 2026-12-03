@@ -179,3 +179,25 @@
     console.log("Uppercase: ", upperCase)
     console.log("LowerCase: ", lowerCase)
 }
+
+// While loop - print 1 to 10
+
+{
+    let i = 1
+    while(i <= 10) {
+        console.log(i)
+        i++
+    }
+}
+
+// sum of 100
+
+{
+    let sum = 0
+    let counting = 1
+    while (counting <= 100) {
+        sum = sum + counting
+        counting++
+    }
+    console.log(sum)
+}
