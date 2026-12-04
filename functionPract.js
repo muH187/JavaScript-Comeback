@@ -151,3 +151,22 @@
 
     console.log(findMostExpensive(products))
 }
+
+// calculate value of inventory 
+
+{
+    function calculateInventoryValue (inventory) {
+        let totalValue = 0
+        for (let i = 0; i < inventory.length; i++) {
+            totalValue += inventory[i].price * inventory[i].quantity
+        }
+        return totalValue
+    }
+    let inventory = [
+    { name: "Laptop", price: 100000, quantity: 3 },
+    { name: "Mouse", price: 2000, quantity: 10 },
+    { name: "Keyboard", price: 4000, quantity: 5 },
+    { name: "Monitor", price: 30000, quantity: 2 }
+    ];
+    console.log(calculateInventoryValue(inventory))
+}
