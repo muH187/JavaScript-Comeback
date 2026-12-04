@@ -22,7 +22,24 @@
     <button id="toggleBtn">Toggle Highlight</button>
     <p id="description">JavaScript makes websites interactive.</p>
 
+    <input type="text" id="itemInput" placeholder="Enter an item">
+    <button id="addBtn">Add Item</button>
+    <ul id="shoppingList"></ul>
+
     <script>
+        const input = document.getElementById("itemInput")
+        const addButton = document.getElementById("addBtn")
+        const ul = document.getElementById("shoppingList")
+        
+        addButton.addEventListener("click", () => {
+            const li = document.createElement("li")
+            li.textContent = input.value
+            ul.appendChild(li)
+
+            input.value = ""
+        })
+
+
         let button2 = document.getElementById("toggleBtn")
         let paragraph2 = document.getElementById("description")
 
