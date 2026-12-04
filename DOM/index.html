@@ -5,6 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
 </head>
+<style>
+    .highlight {
+    background-color: yellow;
+    font-weight: bold;
+}
+</style>
 <body>
     <h1 id="mainHeading">Welcome to my website</h1>
 
@@ -13,7 +19,18 @@
     <button id="welcomeBtn">Click Me</button>
     <p id="result"></p>
 
+    <button id="toggleBtn">Toggle Highlight</button>
+    <p id="description">JavaScript makes websites interactive.</p>
+
     <script>
+        let button2 = document.getElementById("toggleBtn")
+        let paragraph2 = document.getElementById("description")
+
+        button2.addEventListener("click", () => {
+            paragraph2.classList.toggle("highlight")
+        })
+
+
         let heading = document.getElementById("mainHeading")
         let paragraph = document.getElementById("message")
 
