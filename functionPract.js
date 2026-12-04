@@ -239,3 +239,27 @@
     console.log(calculateDepartmentSalary(employees, "HR"))
     console.log(calculateDepartmentSalary(employees, "Finance"))
 }
+
+// find high earners
+
+{
+    function findHighEarners (employees, minSalary) {
+        let highEarners = []
+
+        for (let i = 0; i < employees.length; i++) {
+            if(employees[i].salary >= minSalary) {
+                highEarners.push(employees[i])
+            }
+        }
+        return highEarners
+    }
+    let employees = [
+    { name: "Ali", salary: 50000 },
+    { name: "Ahmed", salary: 45000 },
+    { name: "Daniyal", salary: 80000 },
+    { name: "Salman", salary: 40000 },
+    { name: "Adeel", salary: 95000 },
+    { name: "Usman", salary: 35000 }
+    ];
+    console.log(findHighEarners(employees, 80000))
+}
