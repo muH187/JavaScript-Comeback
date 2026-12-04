@@ -214,3 +214,26 @@
     ];
     console.log(findOutOfStock(products))
 }
+
+// calculate department salary
+
+{
+    function calculateDepartmentSalary (employees, department) {
+        let totalSalary = 0
+        for (let i = 0; i < employees.length; i++) {
+            if (employees[i].department === department) {
+                totalSalary += employees[i].salary
+            }
+        }
+        return totalSalary
+    }
+    let employees = [
+    { name: "Ali", salary: 50000, department: "IT" },
+    { name: "Ahmed", salary: 45000, department: "HR" },
+    { name: "Daniyal", salary: 60000, department: "IT" },
+    { name: "Salman", salary: 40000, department: "Finance" },
+    { name: "Adeel", salary: 55000, department: "IT" },
+    { name: "Usman", salary: 35000, department: "HR" }
+    ];
+    console.log(calculateDepartmentSalary(employees, "Finance"))
+}
