@@ -235,5 +235,7 @@
     { name: "Adeel", salary: 55000, department: "IT" },
     { name: "Usman", salary: 35000, department: "HR" }
     ];
+    console.log(calculateDepartmentSalary(employees, "IT"))
+    console.log(calculateDepartmentSalary(employees, "HR"))
     console.log(calculateDepartmentSalary(employees, "Finance"))
 }
