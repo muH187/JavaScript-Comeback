@@ -263,3 +263,49 @@
     ];
     console.log(findHighEarners(employees, 80000))
 }
+
+// find second highest salary 
+
+{
+    function findSecondHighestSalary(employees) {
+
+        let highestSalary = -Infinity
+        let secondHighestSalary = -Infinity
+
+        let highestEmployee = null
+        let secondHighestEmployee = null
+
+        for(let i = 0; i < employees.length; i++) {
+
+            if(employees[i].salary > highestSalary) {
+
+                secondHighestSalary = highestSalary
+                secondHighestEmployee = highestEmployee
+
+                highestSalary = employees[i].salary
+                highestEmployee = employees[i]
+
+            } else if(
+                employees[i].salary > secondHighestSalary &&
+                employees[i].salary < highestSalary
+            ) {
+
+                secondHighestSalary = employees[i].salary
+                secondHighestEmployee = employees[i]
+            }
+        }
+
+        return secondHighestEmployee
+    }
+
+    let employees = [
+        { name: "Ali", salary: 50000 },
+        { name: "Ahmed", salary: 45000 },
+        { name: "Daniyal", salary: 80000 },
+        { name: "Salman", salary: 40000 },
+        { name: "Adeel", salary: 95000 },
+        { name: "Usman", salary: 35000 }
+    ];
+
+    console.log(findSecondHighestSalary(employees))
+}
