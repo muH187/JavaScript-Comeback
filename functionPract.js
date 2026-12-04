@@ -192,3 +192,25 @@
     ];
     console.log(filterProducts(products, 10000))
 }
+
+// find out of stock products
+
+{
+    function findOutOfStock (products) {
+        let outOfStockProducts = []
+        for (let i = 0; i < products.length; i++) {
+            if (products[i].quantity <= 0) {
+                outOfStockProducts.push(products[i])
+            }
+        }
+        return outOfStockProducts
+    }
+    let products = [
+    { name: "Laptop", quantity: 5 },
+    { name: "Mouse", quantity: 0 },
+    { name: "Keyboard", quantity: 3 },
+    { name: "Monitor", quantity: 0 },
+    { name: "Headphones", quantity: 2 }
+    ];
+    console.log(findOutOfStock(products))
+}
