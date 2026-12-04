@@ -10,9 +10,19 @@
 
     <p id="message">Your account has been created successfully!</p>
 
+    <button id="welcomeBtn">Click Me</button>
+    <p id="result"></p>
+
     <script>
         let heading = document.getElementById("mainHeading")
         let paragraph = document.getElementById("message")
+
+        let button = document.getElementById("welcomeBtn")
+        let resultPara = document.getElementById("result")
+
+        button.addEventListener("click", () => {
+            resultPara.textContent = "Welcome! You have successfully clicked the button."
+        })
 
         paragraph.style.color = "green"
         paragraph.style.fontSize = "24px"
