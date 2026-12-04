@@ -170,3 +170,25 @@
     ];
     console.log(calculateInventoryValue(inventory))
 }
+
+// filter product by price
+
+{
+    function filterProducts (products, maximumPrice) {
+        let filteredProducts = []
+        for (let i = 0; i < products.length; i++) {
+            if(products[i].price <= maximumPrice) {
+                filteredProducts.push(products[i])
+            }
+        }
+        return filteredProducts
+    }
+    let products = [
+    { name: "Laptop", price: 120000 },
+    { name: "Mouse", price: 2500 },
+    { name: "Keyboard", price: 4500 },
+    { name: "Monitor", price: 35000 },
+    { name: "Headphones", price: 8000 }
+    ];
+    console.log(filterProducts(products, 10000))
+}
