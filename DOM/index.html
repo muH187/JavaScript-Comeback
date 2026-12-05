@@ -26,7 +26,25 @@
     <button id="addBtn">Add Item</button>
     <ul id="shoppingList"></ul>
 
+
+    <ul id="shoppingList">
+    <li>Apple <button class="deleteBtn">Delete</button></li>
+    <li>Banana <button class="deleteBtn">Delete</button></li>
+    <li>Mango <button class="deleteBtn">Delete</button></li>
+    </ul>
+
     <script>
+        {
+            const deleteBtn = document.querySelectorAll(".deleteBtn")
+
+            deleteBtn.forEach((button) => {
+                button.addEventListener("click", () => {
+                    button.parentElement.remove()
+                })
+            })
+        }
+
+
         const input = document.getElementById("itemInput")
         const addButton = document.getElementById("addBtn")
         const ul = document.getElementById("shoppingList")
