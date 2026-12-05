@@ -44,7 +44,27 @@
     <li>React</li>
     </ul>
 
+    <p id="descriptionJS">JavaScript is a programming language.</p>
+    <button id="toggleBtnJS">Show More</button>
+
     <script>
+
+        {
+            const paragraph = document.getElementById("descriptionJS")
+            const button = document.getElementById("toggleBtnJS")
+
+            button.addEventListener("click", () => {
+
+                if (button.textContent === "Show More") {
+                    paragraph.textContent = "JavaScript is a programming language used to create interactive websites."
+                    button.textContent = "Show Less"
+                } else {
+                    paragraph.textContent = "JavaScript is a programming language."
+                    button.textContent = "Show More"
+                }
+
+            })
+        }
 
         {
             const li = document.querySelectorAll("li")
