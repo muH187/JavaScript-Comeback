@@ -37,7 +37,25 @@
     <button id="submitBtn">Submit</button>
     <p id="message"></p>
 
+    <ul id="myList">
+    <li>HTML</li>
+    <li>CSS</li>
+    <li>JavaScript</li>
+    <li>React</li>
+    </ul>
+
     <script>
+
+        {
+            const li = document.querySelectorAll("li")
+
+            li.forEach((eachLi) => {
+                eachLi.addEventListener("click", () => {
+                    eachLi.style.backgroundColor = "yellow"
+                })
+            })
+        }
+
 
         {
             const input = document.getElementById("username")
