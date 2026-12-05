@@ -33,7 +33,28 @@
     <li>Mango <button class="deleteBtn">Delete</button></li>
     </ul>
 
+    <input type="text" id="username" placeholder="Enter your name">
+    <button id="submitBtn">Submit</button>
+    <p id="message"></p>
+
     <script>
+
+        {
+            const input = document.getElementById("username")
+            const button = document.getElementById("submitBtn")
+            const paragraph = document.getElementById("message")
+
+            button.addEventListener("click", () => {
+                if(input.value === "") {
+                    paragraph.textContent = "Please Enter your name!"
+                } else {
+                    paragraph.textContent = "Welcome " + input.value
+                }
+
+                input.value = ""
+            })
+        }
+
         {
             const deleteBtn = document.querySelectorAll(".deleteBtn")
 
