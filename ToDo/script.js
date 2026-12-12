@@ -4,16 +4,10 @@ const ul = document.getElementById("todoList")
 const paragraph = document.getElementById("emptyMessage")
 
 button.addEventListener("click", () => {
-    if(input.value === "") {
+    if(input.value.trim() === "") {
         alert("Please enter valid task")
+        return
     }
-
-    if(ul === "") {
-        paragraph.remove()
-    } else if (ul !== "") {
-        
-    }
-
     
     let li = document.createElement("li")
     let deleteBtn = document.createElement("button")
@@ -23,12 +17,23 @@ button.addEventListener("click", () => {
     ul.appendChild(li)
     li.appendChild(deleteBtn)
 
-    deleteBtn.addEventListener("click", () => {
+    deleteBtn.addEventListener("click", (event) => {
+        event.stopPropagation()
         li.remove()
+        if (ul.children.length === 0) {
+        paragraph.style.display = "block"
+    }
     })
 
-    input.value = ""
-    
+    li.addEventListener("click", () => {
+        li.classList.toggle("completed")
+        
+    })
 
-    
+    if(ul.children.length === 1) {
+        paragraph.style.display = "none"
+    } 
+
+    input.value = ""
+        
 })
