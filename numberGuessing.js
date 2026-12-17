@@ -5,8 +5,12 @@ const rl = readline.createInterface({
     output: process.stdout
 })
 
-const computerGuess = 60
+const computerGuess = Math.floor(Math.random() * 100) + 1
 let attempts = 0
+let limitedAttempts = 0
+
+while(limitedAttempts === 12){
+
 
 function guessNumber() {
 
@@ -14,10 +18,12 @@ function guessNumber() {
         if(Number(userGuess) > computerGuess) {
             console.log("Too High, try again.")
             attempts++
+            limitedAttempts++
             guessNumber()
         } else if (Number(userGuess) < computerGuess) {
             console.log("Too Low, try again.")
             attempts++
+            limitedAttempts++
             guessNumber()
         } else {
             console.log(`Congratulations you guessed right in ${attempts} attempt(s)`)
@@ -28,7 +34,4 @@ function guessNumber() {
 }
 
 guessNumber()
-
-
-
-
+}
