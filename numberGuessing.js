@@ -9,9 +9,6 @@ const computerGuess = Math.floor(Math.random() * 100) + 1
 let attempts = 0
 let limitedAttempts = 0
 
-while(limitedAttempts === 12){
-
-
 function guessNumber() {
 
     rl.question("Enter your guess: ", (userGuess) => {
@@ -19,14 +16,25 @@ function guessNumber() {
             console.log("Too High, try again.")
             attempts++
             limitedAttempts++
-            guessNumber()
+            if(limitedAttempts === 12) {
+                console.log("Sorry your attempts are exhausted")
+                rl.close()
+            } else {
+                guessNumber()
+            }
         } else if (Number(userGuess) < computerGuess) {
             console.log("Too Low, try again.")
             attempts++
             limitedAttempts++
-            guessNumber()
+            if(limitedAttempts === 12) {
+                console.log("Sorry your attempts are exhausted")
+                rl.close()
+            } else {
+                guessNumber()
+            }
         } else {
             console.log(`Congratulations you guessed right in ${attempts} attempt(s)`)
+            console.log(`Your remaining attempts were ${12 - limitedAttempts}`)
             rl.close()
         }
     })
@@ -34,4 +42,3 @@ function guessNumber() {
 }
 
 guessNumber()
-}
