@@ -12,6 +12,12 @@ let limitedAttempts = 0
 function guessNumber() {
 
     rl.question("Enter your guess: ", (userGuess) => {
+
+        if(Number.isNaN(Number(userGuess)) || Number(userGuess) > 100 || Number(userGuess) <= 0 || userGuess === "") {
+            console.log("Please Enter Valid Number...")
+            guessNumber()
+        }
+
         if(Number(userGuess) > computerGuess) {
             console.log("Too High, try again.")
             attempts++
