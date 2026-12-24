@@ -1,3 +1,4 @@
+const { escape } = require("querystring")
 const readline = require("readline")
 
 const rl = readline.createInterface({
@@ -13,7 +14,7 @@ let attempts = 0
 let limitedAttempts = 0
 
 function selectingMode() {
-    rl.question("Choose Mode 1. Easy(1-50) 2. Medium(1-100 3. Hard(1-500): ", (modeLevel) => {
+    rl.question("Choose Mode 1. Easy(1-50) 2. Medium(1-100) 3. Hard(1-500): ", (modeLevel) => {
         if(Number(modeLevel) === 1) {
             easyMode()
         } else if(Number(modeLevel) === 2) {
@@ -23,37 +24,49 @@ function selectingMode() {
         } else if(Number.isNaN(Number(modeLevel))) {
             console.log("Please enter valid number...")
             selectingMode()
+        } else if (Number(modeLevel) < 1 || Number(modeLevel) > 3) {
+            console.log("Please enter a number between 1 - 3")
+            selectingMode()
+        } else {
+            console.log("Please select a valid mode.")
+            selectingMode()
         }
     })
 }
 
-function invalidInputCheckMedium() {
+function invalidInputCheckMedium(userGuess) {
     if(Number.isNaN(Number(userGuess)) || Number(userGuess) > 100 || Number(userGuess) <= 0 || userGuess === "") {
             console.log("Please Enter Valid Number...")
-            guessNumber()
+            return false
     }
+    return true
 }
 
 function invalidInputCheckEasy(userGuess) {
     if(Number.isNaN(Number(userGuess)) || Number(userGuess) > 50 || Number(userGuess) <= 0 || userGuess === "") {
             console.log("Please Enter Valid Number...")
-            easyMode(userGuess)
+            return false
     }
+    return true
 }
 
-function invalidInputCheckHard() {
+function invalidInputCheckHard(userGuess) {
     if(Number.isNaN(Number(userGuess)) || Number(userGuess) > 500 || Number(userGuess) <= 0 || userGuess === "") {
             console.log("Please Enter Valid Number...")
-            hardMode()
+            return false
     }
+    return true
 }
 
-function easyMode(userGuess) {
-
-    invalidInputCheckEasy()
+function easyMode() {
 
     rl.question("Enter your guess: ", (userGuess) => {
-      
+
+        if(!invalidInputCheckEasy(userGuess)) {
+            return false
+            
+        }        
+              
         if(Number(userGuess) > easyCompGuess) {
             console.log("Too High, try again.")
             attempts++
@@ -75,6 +88,7 @@ function easyMode(userGuess) {
                 easyMode(userGuess)
             }
         } else if (Number(userGuess) === easyCompGuess) {
+            attempts++
             console.log(`Congratulations you guessed right in ${attempts} attempt(s)`)
             console.log(`Your remaining attempts were ${12 - attempts}`)
             rl.close()
@@ -85,10 +99,14 @@ function easyMode(userGuess) {
 
 function hardMode() {
 
-    invalidInputCheckHard()
-
+    
     rl.question("Enter your guess: ", (userGuess) => {
-      
+        
+        if(!invalidInputCheckHard(userGuess)) {
+            return false
+        }
+        hardMode()
+
         if(Number(userGuess) > hardCompGuess) {
             console.log("Too High, try again.")
             attempts++
@@ -110,6 +128,7 @@ function hardMode() {
                 hardMode()
             }
         } else if (Number(userGuess) === hardCompGuess) {
+            attempts++
             console.log(`Congratulations you guessed right in ${attempts} attempt(s)`)
             console.log(`Your remaining attempts were ${12 - attempts}`)
             rl.close()
@@ -119,10 +138,13 @@ function hardMode() {
 
 function guessNumber() {
 
-    invalidInputCheckMedium()
-
+    
     rl.question("Enter your guess: ", (userGuess) => {
-      
+        
+        if(!invalidInputCheckMedium(userGuess)) {
+            return false
+        }
+        guessNumber()
         if(Number(userGuess) > computerGuess) {
             console.log("Too High, try again.")
             attempts++
@@ -144,6 +166,7 @@ function guessNumber() {
                 guessNumber()
             }
         } else if (Number(userGuess) === computerGuess) {
+            attempts++
             console.log(`Congratulations you guessed right in ${attempts} attempt(s)`)
             console.log(`Your remaining attempts were ${12 - attempts}`)
             rl.close()
